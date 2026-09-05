@@ -1,1 +1,3 @@
-Welcome to the EditorExtensions wiki!
+## Атрибуты
+### Виды атрибутов
+* Placeholder
