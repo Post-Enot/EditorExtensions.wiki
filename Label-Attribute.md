@@ -20,4 +20,4 @@
 
 **См. также:**
 
-Для того, чтобы убрать подпись, используйте отдельный атрибут [WithoutAttribte](https://github.com/Post-Enot/EditorExtensions/wiki/Without-Label-Attribute).
+Для того, чтобы убрать подпись, используйте отдельный атрибут [Without Label](https://github.com/Post-Enot/EditorExtensions/wiki/Without-Label-Attribute).
