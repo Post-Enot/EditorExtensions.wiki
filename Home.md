@@ -11,6 +11,9 @@
 
 ### Атрибуты классов
 
+- [Hide Class Field]()
+- [Hide Open Button]()
+- [Hide Inspector]()
 - [Read Only Inspector]()
 - [Read Only Inspector In Editor Mode]()
 - [Read Only Inspector In Play Mode]()
