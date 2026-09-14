@@ -4,7 +4,7 @@
 
 * [Placeholder](https://github.com/Post-Enot/EditorExtensions/wiki/Placeholder-Attribute)
 * [Label](https://github.com/Post-Enot/EditorExtensions/wiki/Label-Attribute)
-* [WithoutLabel](https://github.com/Post-Enot/EditorExtensions/wiki/Without-Label-Attribute)
-* [ReadOnly]()
-* [ReadOnlyInEditorMode]()
-* [ReadOnlyInPlayMode]()
+* [Without Label](https://github.com/Post-Enot/EditorExtensions/wiki/Without-Label-Attribute)
+* [Read Only]()
+* [Read Only In Editor Mode]()
+* [Read Only In Play Mode]()
